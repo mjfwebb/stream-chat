@@ -14,7 +14,7 @@
     "format:fix": "oxfmt ."
   },
   "dependencies": {
-    "@sentry/react": "11.20.0",
+    "@sentry/react": "11.21.0",
     "@twemoji/api": "17.0.3",
     "classnames": "2.5.1",
     "color": "5.0.3",
@@ -34,8 +34,8 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "less": "4.9.1",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "styled-components": "6.7.0",
     "typescript": "7.0.2",
