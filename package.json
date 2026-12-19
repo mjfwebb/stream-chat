@@ -18,7 +18,7 @@
     "@twemoji/api": "17.0.3",
     "classnames": "2.5.1",
     "color": "5.0.3",
-    "motion": "15.0.2",
+    "motion": "15.0.3",
     "picocolors": "1.1.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -39,7 +39,7 @@
     "oxlint-tsgolint": "7.0.2009",
     "styled-components": "6.7.0",
     "typescript": "7.0.2",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "vitest": "5.1.2"
   },
   "engines": {
