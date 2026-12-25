@@ -26,13 +26,13 @@
     "react-virtuoso": "4.18.27",
     "wouter": "3.13.0",
     "zod": "4.6.7",
-    "zustand": "5.1.0"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-react": "6.4.0",
     "less": "4.9.1",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
